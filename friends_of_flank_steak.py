@@ -45,7 +45,7 @@ HEADERS = {
 # Nutrislice location slugs (replaces the old htmlName URL-escaped names)
 diningHalls = [
     {"name": "Shaw",   "slug": "the-vista-at-shaw"},
-    {"name": "SnyPhi", "slug": "the-gallery-at-synderphillips"},
+    {"name": "SnyPhi", "slug": "the-gallery-at-snyderphillips"},
     {"name": "Akers",  "slug": "the-edge-at-akers"},
     {"name": "Case",   "slug": "south-pointe-at-case"},
     {"name": "Brody",  "slug": "brody-square"},
